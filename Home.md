@@ -18,3 +18,5 @@ OR without commas
 ```
 OR without commas
 ```
+./autopush.sh Here your commit
+```
